@@ -1,0 +1,28 @@
+{
+  "id": "logic-001",
+  "regionId": "valley-of-logic",
+  "type": "multiple-choice",
+  "difficulty": "easy",
+  "prompt": "نمونه متن معما را اینجا بنویسید.",
+  "options": [
+    {
+      "id": "a",
+      "text": "گزینه اول"
+    },
+    {
+      "id": "b",
+      "text": "گزینه دوم"
+    }
+  ],
+  "answer": {
+    "optionId": "b"
+  },
+  "explanation": "توضیح کوتاه و روشن درباره دلیل پاسخ.",
+  "suggestedTimeSeconds": 12,
+  "baseScore": 100,
+  "tags": [
+    "pattern",
+    "logic"
+  ],
+  "active": true
+}

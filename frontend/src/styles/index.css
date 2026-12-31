@@ -1,0 +1,70 @@
+@import "./tokens.css";
+
+:root {
+  font-family: Tahoma, Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 50% 15%, rgba(194, 145, 65, 0.14), transparent 35%),
+    var(--color-background);
+}
+
+.welcome-panel {
+  width: min(100%, 560px);
+  padding: 36px 28px;
+  text-align: center;
+  border: 1px solid rgba(211, 169, 91, 0.28);
+  border-radius: 24px;
+  background: rgba(22, 34, 52, 0.88);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+}
+
+.eyebrow {
+  color: var(--color-accent);
+  font-size: 0.9rem;
+}
+
+h1 {
+  margin: 16px 0 4px;
+  font-size: clamp(2.2rem, 8vw, 4rem);
+}
+
+.subtitle {
+  margin-top: 0;
+  color: var(--color-muted);
+  letter-spacing: 0.08em;
+}
+
+.intro {
+  line-height: 2;
+  color: var(--color-muted);
+}
+
+code {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
