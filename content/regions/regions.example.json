@@ -1,0 +1,26 @@
+[
+  {
+    "id": "valley-of-logic",
+    "nameFa": "دره منطق",
+    "order": 1,
+    "status": "mvp"
+  },
+  {
+    "id": "forest-of-forgotten-memories",
+    "nameFa": "جنگل فراموشی",
+    "order": 2,
+    "status": "mvp"
+  },
+  {
+    "id": "city-of-mirrors",
+    "nameFa": "شهر آینه‌ها",
+    "order": 3,
+    "status": "mvp"
+  },
+  {
+    "id": "endless-library",
+    "nameFa": "کتابخانه بی‌پایان",
+    "order": 4,
+    "status": "locked"
+  }
+]
