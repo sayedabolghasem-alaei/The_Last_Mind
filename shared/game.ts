@@ -70,6 +70,7 @@ export interface StageProgress {
   completed: boolean;
   bestScore: number;
   attempts: number;
+  unlocked: boolean;
 }
 
 export interface WorldStageSummary {
