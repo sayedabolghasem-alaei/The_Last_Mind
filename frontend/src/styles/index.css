@@ -1,5 +1,5 @@
 @import "./tokens.css";
-@import "./home.css";
+@import "./home.css";\n@import "./world-map.css";
 
 :root {
   font-family: Tahoma, Arial, sans-serif;
