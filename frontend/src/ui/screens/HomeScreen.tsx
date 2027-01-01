@@ -37,7 +37,7 @@ function BrandMark() {
   );
 }
 
-export function HomeScreen() {
+export interface HomeScreenProps {\n  /** App-level navigation callback supplied by the app owner. */\n  onStartAdventure?: () => void;\n}\n\nexport function HomeScreen({ onStartAdventure }: HomeScreenProps = {}) {
   const [activePanel, setActivePanel] = useState<HomePanel>(null);
 
   useEffect(() => {
@@ -111,7 +111,7 @@ export function HomeScreen() {
               <button
                 type="button"
                 className="button-primary"
-                onClick={() => setActivePanel("intro")}
+                onClick={() => (onStartAdventure ? onStartAdventure() : setActivePanel("intro"))}
               >
                 <span>شروع ماجراجویی</span>
                 <span className="button-arrow" aria-hidden="true">←</span>
